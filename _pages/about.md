@@ -24,6 +24,27 @@ Open to collaborations. Feel free to reach out if you are interested in my resea
     <div class="pub__body">
       <p class="pub__venue">medRxiv</p>
       <h3 class="pub__title">
+        <a href="https://www.medrxiv.org/content/10.64898/2026.05.06.26352560v1">Long-Term Health and Economic Outcomes associated with Smoking Cessation and Lung Cancer Screening in Singapore: A Microsimulation Analysis</a>
+      </h3>
+      <p class="pub__authors">
+        <strong>Yichen He</strong>, Shihui Jin, Xinyu Zhang,
+        King Ian Fong, Yi Wang, Kelvin Bryan Tan, Ross Soo,
+        Jue Tao Lim, Borame L Dickens
+      </p>
+      <p class="pub__links">
+        <a href="https://www.medrxiv.org/content/10.64898/2026.05.06.26352560v1">medRxiv</a>
+      </p>
+    </div>
+    <figure class="pub__figure">
+      <img src="/images/DEMOS-MISCAN-Lung_model_schematic.jpg" alt="DEMOS-MISCAN-Lung model schematic" loading="lazy">
+    </figure>
+  </li>
+
+
+  <li class="pub">
+    <div class="pub__body">
+      <p class="pub__venue">medRxiv</p>
+      <h3 class="pub__title">
         <a href="https://www.medrxiv.org/content/10.1101/2025.10.24.25338708v1">Hepatitis C transmission and progression among people who have injected drugs in Singapore: Modelling treatment for eradication</a>
       </h3>
       <p class="pub__authors">
@@ -39,25 +60,6 @@ Open to collaborations. Feel free to reach out if you are interested in my resea
     </figure>
   </li>
 
-  <li class="pub">
-    <div class="pub__body">
-      <p class="pub__venue">medRxiv</p>
-      <h3 class="pub__title">
-        <a href="https://www.medrxiv.org/content/10.64898/2026.05.06.26352560v1">Time for Tobacco Elimination: Modelling smoking cessation strategies and lung cancer screening in Singapore</a>
-      </h3>
-      <p class="pub__authors">
-        <strong>Yichen He</strong>, Shihui Jin, Xinyu Zhang,
-        King Ian Fong, Yi Wang, Kelvin Bryan Tan, Ross Soo,
-        Jue Tao Lim, Borame L Dickens
-      </p>
-      <p class="pub__links">
-        <a href="https://www.medrxiv.org/content/10.64898/2026.05.06.26352560v1">medRxiv</a>
-      </p>
-    </div>
-    <figure class="pub__figure">
-      <img src="/images/DEMOS-MISCAN-Lung_model_schematic.jpg" alt="DEMOS-MISCAN-Lung model schematic" loading="lazy">
-    </figure>
-  </li>
 
   <li class="pub">
     <div class="pub__body">
