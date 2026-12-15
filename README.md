@@ -15,28 +15,28 @@
 
 See more info at https://academicpages.github.io/
 
-## Publishing a daily digest
+## Publishing a weekly digest
 
-The **Daily Digest** navigation tab opens `/daily-digest/`, listing entries newest first.
-Add each Markdown file to `_daily_digest/`, for example `_daily_digest/2026-10-22.md`,
+The **Weekly Digest** navigation tab opens `/weekly_digest/`, listing entries newest first.
+Add each Markdown file to `_weekly_digest/`, for example `_weekly_digest/2026-10-22.md`,
 with this front matter at the very beginning:
 
 ```markdown
 ---
-title: "Daily Digest — October 22, 2026"
+title: "Weekly Digest — October 22, 2026"
 date: 2026-10-22
-excerpt: "A short summary of today's digest."
+excerpt: "A short summary of this week's digest."
 ---
 
 ## Highlights
 
-Write or paste your daily digest here.
+Write or paste your weekly digest here.
 ```
 
-Change the filename, title, date, and content for each day. The example entry will
-appear at `/daily-digest/2026-10-22/`. The `excerpt` is optional.
+Change the filename, title, date, and content for each week. The example entry will
+appear at `/weekly_digest/2026-10-22/`. The `excerpt` is optional.
 
-To upload using GitHub, open `_daily_digest/` in the repository, choose **Add file →
+To upload using GitHub, open `_weekly_digest/` in the repository, choose **Add file →
 Upload files**, and commit your Markdown file to the branch used for GitHub Pages.
 You can also copy the file into the local folder, commit it, and push. Once GitHub
 Pages rebuilds, the entry appears in the archive. Uploads happen through the

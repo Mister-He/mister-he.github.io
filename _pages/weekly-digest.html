@@ -1,0 +1,15 @@
+---
+layout: archive
+title: "Weekly Digest"
+permalink: /weekly_digest/
+author_profile: true
+---
+
+{% include base_path %}
+
+{% assign digests = site.weekly_digest | sort: 'date' | reverse %}
+{% for post in digests %}
+  {% include archive-single.html %}
+{% else %}
+  <p>No weekly digests published yet.</p>
+{% endfor %}

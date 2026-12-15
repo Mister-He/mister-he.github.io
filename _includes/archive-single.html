@@ -11,7 +11,7 @@
 {% else %}
   {% assign title = post.title %}
 {% endif %}
-{% if post.collection == 'daily_digest' %}
+{% if post.collection == 'weekly_digest' %}
   {% assign title = post.date | date: "%B %-d, %Y" %}
 {% endif %}
 
@@ -43,7 +43,7 @@
       <p class="archive__item-meta">Published in <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }}</p>
     {% elsif post.date or post.read_time or post.paper_count %}
       <p class="archive__item-meta">
-        {%- if post.date and post.collection != 'daily_digest' -%}
+        {%- if post.date and post.collection != 'weekly_digest' -%}
           <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
         {%- endif -%}
         {%- if post.read_time -%}
@@ -55,7 +55,7 @@
       </p>
     {% endif %}
 
-    {% if post.collection == 'daily_digest' %}
+    {% if post.collection == 'weekly_digest' %}
     {% elsif post.excerpt and site.read_more != 'enabled' %}
     <p class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify }}</p>
     {% elsif post.excerpt and site.read_more == 'enabled' %}
